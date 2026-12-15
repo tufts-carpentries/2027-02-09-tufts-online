@@ -510,8 +510,8 @@ of code below the Schedule `<h2>` header below with
 {% endcomment %}
 
 <div class="card mb-2">
-  <div  display: block>
- {% include custom-schedule.html %}
+   <div class="card flex-fill">
+     {% include custom-schedule.html %}
 
     {% comment %}
     Edit/replace the text above if you want to include a schedule table.
