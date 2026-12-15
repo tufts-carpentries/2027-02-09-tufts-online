@@ -510,7 +510,7 @@ of code below the Schedule `<h2>` header below with
 {% endcomment %}
 
 <div class="card mb-2">
- {% raw %}{% include custom-schedule.html %}{% endraw %}
+ {% include custom-schedule.html %}
 
     {% comment %}
     Edit/replace the text above if you want to include a schedule table.
